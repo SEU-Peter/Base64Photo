@@ -4,9 +4,9 @@
 
 ## 下载
 
-- **Mac 版**：`Excel照片转换工具-Mac版.zip`
-- **Win7 32 位版**：`Excel照片转换工具-Win7-32位版.zip`
-- **通用单文件版**：`Excel照片转换.html`
+- **Mac 版**：`Base64Photo-macOS.zip`
+- **Win7 32 位版**：`Base64Photo-Win7-x86.zip`
+- **通用单文件版**：`Base64Photo.html`
 
 解压后双击 `Start.html`，选择 Excel，点击“转换并保存 Excel”。无需安装、无需联网，文件仅在本机处理。
 

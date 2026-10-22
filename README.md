@@ -10,9 +10,9 @@
 
 | 版本 | 下载文件 | 使用方式 |
 | --- | --- | --- |
-| macOS | `Excel照片转换工具-Mac版.zip` | 解压后双击 `Start.html` |
-| Windows 7 32 位 | `Excel照片转换工具-Win7-32位版.zip` | 解压后使用兼容浏览器打开 `Start.html` |
-| 单文件通用版 | `Excel照片转换.html` | 保存到电脑后用浏览器打开 |
+| macOS | `Base64Photo-macOS.zip` | 解压后双击 `Start.html` |
+| Windows 7 32 位 | `Base64Photo-Win7-x86.zip` | 解压后使用兼容浏览器打开 `Start.html` |
+| 单文件通用版 | `Base64Photo.html` | 保存到电脑后用浏览器打开 |
 
 1. 点击“选择 Excel 文件”，选择 `.xlsx`，也可将文件拖入窗口。
 2. 点击“转换并保存 Excel”。
@@ -51,7 +51,7 @@ Mac 可使用 Safari、Chrome 或 Firefox。Win7 32 位可使用已安装的兼�
 node build.mjs
 ```
 
-生成文件位于 `dist/`，包含通用 HTML 和两个系统压缩包。包内文件名使用英文，便于旧 Windows 解压工具处理。
+生成文件位于 `dist/`，包含通用 HTML 和两个系统压缩包。本地构建保留中文文件名，GitHub Release 使用上表中的英文附件名；文件内容相同。包内文件名使用英文，便于旧 Windows 解压工具处理。
 
 运行浏览器测试：
 
