@@ -1,0 +1,17 @@
+{
+  "name": "base64photo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "离线将 Excel 中的 Base64 图片编码转换为嵌入照片，适配 macOS 和 Windows 7 32 位浏览器。",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node verify.mjs",
+    "check": "node --check converter.js && node --check app.js && node --check build.mjs && node --check verify.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Excel 照片转换</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f8;color:#253047;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.6}.wrap{width:560px;max-width:92%;margin:9vh auto 40px}header{margin-bottom:28px}h1{font-size:27px;font-weight:600;letter-spacing:-.6px;margin:0 0 8px}p{margin:0;color:#727b8c}.card{background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:32px;box-shadow:0 8px 32px rgba(27,40,60,.035)}.choose{display:block;width:100%;background:#fafbfc;border:1px dashed #b8c2d2;border-radius:10px;padding:27px 14px;cursor:pointer;color:#263c60;font-size:16px}.choose:hover{border-color:#486daf;background:#f5f8fe}.filename{margin:12px 0 24px;font-size:13px;color:#70798a;word-break:break-all;min-height:21px}.primary{display:block;width:100%;border:0;border-radius:9px;background:#2d59a0;color:#fff;padding:13px 16px;font-size:15px;cursor:pointer}.primary:hover{background:#234d90}button:disabled{opacity:.45;cursor:default}button:focus{outline:2px solid #96b3e1;outline-offset:3px}.status{margin-top:20px;min-height:23px;color:#4b5b73;font-size:13px}.download{display:none;background:none;border:0;color:#2d59a0;text-decoration:underline;padding:10px 0 0;cursor:pointer;font-size:13px}pre{display:none;white-space:pre-wrap;word-break:break-all;padding:13px;background:#fff8eb;border-radius:7px;color:#855e23;font-family:inherit;font-size:12px;max-height:180px;overflow:auto}footer{text-align:center;margin-top:20px;color:#8992a1;font-size:12px}.hint{margin-top:8px;font-size:12px;color:#8a93a2}input{display:none}@media(max-width:500px){.card{padding:24px}.wrap{margin-top:45px}}
+.wrap{display:block}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><h1>Excel 照片转换</h1><p>把表格里的 Base64 编码还原成照片。</p></header>
+<section class="card" aria-label="转换 Excel">
+<input id="file" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
+<button id="select" class="choose" type="button">选择 Excel 文件</button>
+<div id="filename" class="filename">支持 .xlsx，也可将文件拖到这里</div>
+<button id="convert" class="primary" type="button" disabled>转换并保存 Excel</button>
+<div id="status" class="status" role="status" aria-live="polite">自动识别全部工作表中的照片编码。</div>
+<button id="download" class="download" type="button">再次保存转换结果</button>
+<pre id="details"></pre>
+</section>
+<footer>离线运行 · 文件仅在本机处理<p class="hint">Mac / Windows · 免安装 · 无需联网</p></footer>
+<noscript>请启用浏览器 JavaScript 后使用。</noscript>
+</main>
+<script>/*__ZIP_LIBRARY__*/</script>
+<script>/*__CONVERTER__*/</script>
+<script>/*__APP__*/</script>
+</body></html>
