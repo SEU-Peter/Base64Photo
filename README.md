@@ -2,6 +2,10 @@
 
 将 Excel 单元格里的 Base64 图片编码还原为照片，再导出为 `.xlsx`。界面简洁，双击打开即可使用，无需安装 Office、Python 或 Node.js。
 
+**[在线使用 Base64Photo](https://seu-peter.github.io/Base64Photo/)**
+
+网页版打开后，文件读取、照片转换和导出均在浏览器本机完成，不会上传 Excel 或照片。也可下载下方离线版使用。
+
 ![工具界面](docs/screenshot.png)
 
 ## 下载与使用
@@ -52,6 +56,8 @@ node build.mjs
 ```
 
 生成文件位于 `dist/`，包含通用 HTML 和两个系统压缩包。本地构建保留中文文件名，GitHub Release 使用上表中的英文附件名；文件内容相同。包内文件名使用英文，便于旧 Windows 解压工具处理。
+
+构建同时生成 `_site/index.html`。推送到 `main` 后，GitHub Actions 会自动将 `_site/` 发布到 GitHub Pages；也可在 Actions 中手动运行 `Deploy GitHub Pages`。
 
 运行浏览器测试：
 

@@ -12,8 +12,11 @@ for (const [marker, file] of [['/*__ZIP_LIBRARY__*/', 'vendor/jszip.min.js'], ['
 }
 await fs.mkdir(path.join(root, 'dist'), { recursive: true });
 await fs.writeFile(path.join(root, 'dist', 'Excel照片转换.html'), html);
+await fs.mkdir(path.join(root, '_site'), { recursive: true });
+await fs.writeFile(path.join(root, '_site', 'index.html'), html);
 const readme = await fs.readFile(path.join(root, '使用说明.txt'), 'utf8');
 const license = await fs.readFile(path.join(root, 'vendor', 'JSZip-LICENSE.txt'), 'utf8');
+await fs.writeFile(path.join(root, '_site', 'LICENSE.txt'), license);
 for (const version of ['Mac版', 'Win7-32位版']) {
   const zip = new JSZip();
   const folder = zip.folder('ExcelPhotoConverter');
