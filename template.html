@@ -4,39 +4,39 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; font-src data:; object-src 'none'; base-uri 'none'">
 <title>Excel 照片转换</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f6f8;color:#253047;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.6}.wrap{width:560px;max-width:92%;margin:9vh auto 40px}header{margin-bottom:28px}h1{font-size:27px;font-weight:600;letter-spacing:-.6px;margin:0 0 8px}p{margin:0;color:#727b8c}.card{background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:32px;box-shadow:0 8px 32px rgba(27,40,60,.035)}.choose{display:block;width:100%;background:#fafbfc;border:1px dashed #b8c2d2;border-radius:10px;padding:27px 14px;cursor:pointer;color:#263c60;font-size:16px}.choose:hover{border-color:#486daf;background:#f5f8fe}.filename{margin:12px 0 24px;font-size:13px;color:#70798a;word-break:break-all;min-height:21px}.primary{display:block;width:100%;border:0;border-radius:9px;background:#2d59a0;color:#fff;padding:13px 16px;font-size:15px;cursor:pointer}.primary:hover{background:#234d90}button:disabled{opacity:.45;cursor:default}button:focus{outline:2px solid #96b3e1;outline-offset:3px}.status{margin-top:20px;min-height:23px;color:#4b5b73;font-size:13px}.download{display:none;background:none;border:0;color:#2d59a0;text-decoration:underline;padding:10px 0 0;cursor:pointer;font-size:13px}pre{display:none;white-space:pre-wrap;word-break:break-all;padding:13px;background:#fff8eb;border-radius:7px;color:#855e23;font-family:inherit;font-size:12px;max-height:180px;overflow:auto}footer{text-align:center;margin-top:20px;color:#8992a1;font-size:12px}.hint{margin-top:8px;font-size:12px;color:#8a93a2}input{display:none}@media(max-width:500px){.card{padding:24px}.wrap{margin-top:45px}}
 .wrap{display:block}
 .github-link{float:right;display:inline-flex;align-items:center;margin-top:5px;padding:7px 10px;border:1px solid #dce1e9;border-radius:8px;background:#fff;color:#4b5b73;text-decoration:none;font-size:13px}.github-link svg{width:20px;height:20px;margin-right:6px;fill:currentColor}.github-link:hover{border-color:#9aaac2;color:#253047}.github-link:focus,.notice a:focus{outline:2px solid #96b3e1;outline-offset:3px}header h1{margin-right:112px}.notice{margin:0 0 22px;padding:13px 15px;border:1px solid #ecdbb7;border-radius:9px;background:#fff9ed;color:#745621;font-size:13px}.notice strong{display:block;margin-bottom:4px;font-weight:600}.notice p{color:#806638;font-size:12px;line-height:1.7}.notice a{color:#73521a;text-underline-offset:2px}@media(max-width:360px){h1{font-size:23px}.github-link{padding:6px 8px;font-size:12px}.github-link svg{width:17px;height:17px}header h1{margin-right:99px}}
+/*__FAMILY_CSS__*/
+/*__THEME_CSS__*/
 </style>
 </head>
-<body>
-<main class="wrap">
-<header>
-<a class="github-link" href="https://github.com/SEU-Peter/Base64Photo" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 Base64Photo 公开仓库">
+<body class="suite-app" data-theme="iris">
+<header class="suite-masthead" id="top"><div class="suite-header-inner"><a class="suite-brand" href="#top" aria-label="Base64Photo">Base64Photo<span class="suite-spark" aria-hidden="true">✳</span></a><div class="suite-header-actions"><span class="suite-local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/><path d="m8.5 12 2.3 2.3 4.7-5"/></svg>文件仅在浏览器处理</span><a class="github-link" href="https://github.com/SEU-Peter/Base64Photo" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 Base64Photo 公开仓库">
 <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-<span>GitHub</span></a>
-<h1>Excel 照片转换</h1><p>把表格里的 Base64 编码还原成照片。</p>
-</header>
-<section class="card" aria-label="转换 Excel">
-<aside class="notice" aria-label="保密提醒">
+<span>GitHub</span></a></div></div></header>
+<main class="wrap suite-main"><div class="suite-strip"><div class="suite-tabs"><span class="suite-tab active">照片转换</span></div><span class="suite-caption">把编码还原成看得见的照片</span></div>
+<section class="card suite-workspace" aria-label="转换 Excel">
+<div class="suite-heading"><div><h1>Excel 照片转换</h1><p>把表格里的 Base64 编码还原成照片。</p></div></div>
+<div class="conversion-steps" aria-label="转换步骤"><span class="active"><i>1</i>选择文件</span><b></b><span><i>2</i>还原照片</span><b></b><span><i>3</i>保存表格</span></div>
+<div class="conversion-grid"><div class="conversion-config"><aside class="notice" aria-label="保密提醒">
 <strong>请勿上传涉密文件</strong>
 <p>涉密文件请<a href="https://github.com/SEU-Peter/Base64Photo/releases/latest" target="_blank" rel="noopener noreferrer">下载离线版</a>，在符合保密要求的本地环境部署、处理。</p>
 </aside>
+<h2 class="section-label"><svg class="suite-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h5"/></svg>源文件</h2>
 <input id="file" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
-<button id="select" class="choose" type="button">选择 Excel 文件</button>
+<button id="select" class="choose" type="button"><span class="upload-symbol"><svg class="suite-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M12 18v-7m-3 3 3-3 3 3"/></svg></span><span>选择 Excel 文件</span><small>XLSX · 文件仅在本机处理</small></button>
 <div id="filename" class="filename">支持 .xlsx，也可将文件拖到这里</div>
 <button id="convert" class="primary" type="button" disabled>转换并保存 Excel</button>
 <div id="status" class="status" role="status" aria-live="polite">自动识别全部工作表中的照片编码。</div>
-<button id="download" class="download" type="button">再次保存转换结果</button>
-<pre id="details"></pre>
+<button id="download" class="download" type="button">再次保存转换结果</button><pre id="details"></pre>
+</div><aside class="conversion-preview"><div class="photo-art" aria-hidden="true"><svg viewBox="0 0 36 36"><rect x="4" y="5" width="28" height="26" rx="3"/><circle cx="12" cy="13" r="3"/><path d="m6 27 8-8 5 5 4-5 7 8"/></svg><span>✧</span></div><h2>照片会嵌入对应位置</h2><p>一次处理全部工作表，保留其他内容与格式。<br>转换完成后，直接下载照片版 Excel。</p><div class="photo-features"><span>自动识别</span><span>按比例缩放</span><span>原文件不变</span></div></aside></div>
 </section>
-<footer>离线运行 · 文件仅在本机处理<p class="hint">Mac / Windows · 免安装 · 无需联网</p></footer>
-<noscript>请启用浏览器 JavaScript 后使用。</noscript>
-</main>
-<script>/*__ZIP_LIBRARY__*/</script>
-<script>/*__CONVERTER__*/</script>
-<script>/*__APP__*/</script>
+<p class="local-footnote">离线运行 · 文件仅在本机处理<span>Mac / Windows · 免安装 · 无需联网</span></p>
+<footer class="suite-footer">© 2026 Designed by <span class="script-name">Wan Ye</span></footer>
+<noscript>请启用浏览器 JavaScript 后使用。</noscript></main>
+<script>/*__ZIP_LIBRARY__*/</script><script>/*__CONVERTER__*/</script><script>/*__APP__*/</script>
 </body></html>
