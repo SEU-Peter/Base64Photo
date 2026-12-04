@@ -25,7 +25,7 @@
     },
     {
       "id": "guide",
-      "href": "#下载与使用",
+      "href": "docs/usage.md",
       "alt": "使用指南",
       "message": "使用指南",
       "color": "#647f60"

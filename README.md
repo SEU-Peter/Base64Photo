@@ -1,100 +1,88 @@
-# Base64Photo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cover-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/cover-light.svg">
+  <img alt="Base64Photo — 让编码，变回照片。" src="docs/assets/cover-light.svg" width="1200">
+</picture>
 
-将 Excel 单元格里的 Base64 图片编码还原为照片，再导出为 `.xlsx`。可在线使用，也可下载到本地离线运行，无需安装 Office、Python 或 Node.js。
-
+<p align="center">
+  <strong>Excel 照片还原 · 浏览器本机处理 · 在线与离线</strong>
+</p>
 <!-- readme-badges:start -->
 <p align="center">
   <a href="https://seu-peter.github.io/Base64Photo/"><img src="docs/assets/badges/online.svg" alt="在线使用"></a>
   <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest/download/Base64Photo.html"><img src="docs/assets/badges/offline.svg" alt="离线单文件"></a>
   <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest"><img src="docs/assets/badges/download.svg" alt="下载离线版"></a>
-  <a href="#下载与使用"><img src="docs/assets/badges/guide.svg" alt="使用指南"></a>
+  <a href="docs/usage.md"><img src="docs/assets/badges/guide.svg" alt="使用指南"></a>
   <a href="https://github.com/SEU-Peter/Base64Photo/releases"><img src="docs/assets/badges/history.svg" alt="更新记录"></a>
   <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest"><img src="docs/assets/badges/version.svg" alt="已发布版本"></a>
   <a href="https://github.com/SEU-Peter/Base64Photo/commits/main/"><img src="docs/assets/badges/updated.svg" alt="最近更新"></a>
 </p>
 <!-- readme-badges:end -->
 
-网页版打开后，文件读取、照片转换和导出均在浏览器本机完成，不会上传 Excel 或照片。
+Base64Photo 将 Excel 单元格中的 Base64 图片编码还原为照片，再导出为新的 `.xlsx`。自动检查全部工作表，保留其他单元格内容、公式与已有图片；无需安装 Office。
 
-## 保密提醒
+> **请勿在公开网页上传或处理涉密文件。** 涉密文件请下载离线版，在符合要求的本地环境中部署和处理。
 
-**请勿上传涉密文件。** 涉密文件请[下载离线版](https://github.com/SEU-Peter/Base64Photo/releases/latest)，在符合保密要求的本地环境部署、处理，不要使用公开网页处理。
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/assets/guide-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/assets/guide-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/guide-dark.svg">
+  <img alt="自动识别：扫描全部工作表，得到有效图片编码；还原照片：按比例嵌入图片，得到工作簿内照片；保存结果：另存为照片版 Excel，得到照片版.xlsx。" src="docs/assets/guide-light.svg" width="1200">
+</picture>
 
-离线版解压后双击 `Start.html` 即可运行，无需启动服务器，处理时无需联网。页面在文件选择按钮上方显示保密提醒，并提供离线版下载入口。
+## 开始使用
 
-![工具界面](docs/screenshot.png)
+1. 打开 **[在线工具](https://seu-peter.github.io/Base64Photo/)**，或下载离线 HTML；ZIP 包完整解压后打开 `Start.html`。
+2. 选择或拖入一个 `.xlsx` 工作簿，点击“转换并保存 Excel”。
+3. 下载 `原文件名_照片版.xlsx`，在 Excel 或 WPS 中核对照片与记录的对应关系。
 
-## 下载与使用
+> 文件读取、照片转换与导出均在当前浏览器内完成，不上传 Excel 或照片。原始文件保持不变；编码已被截断时无法补回丢失的图片数据。
 
-前往 [Releases](https://github.com/SEU-Peter/Base64Photo/releases/latest)，按电脑系统下载：
+## 主要功能
 
-| 版本 | 下载文件 | 使用方式 |
+| 功能 | 可以完成的工作 | 关键细节 |
 | --- | --- | --- |
-| macOS | `Base64Photo-macOS.zip` | 解压后双击 `Start.html` |
-| Windows 7 32 位 | `Base64Photo-Win7-x86.zip` | 解压后使用兼容浏览器打开 `Start.html` |
-| 单文件通用版 | `Base64Photo.html` | 保存到电脑后用浏览器打开 |
+| **自动识别** | 扫描所有工作表，识别 JPEG、PNG、GIF、BMP 编码 | 支持 data:image 前缀、换行与空白，无需指定照片列 |
+| **照片还原** | 将有效编码转换为嵌入图片，按比例缩放 | 无效或截断的编码保留原文，并显示所在位置 |
+| **保留与导出** | 另存照片版 XLSX，保留原有内容、公式和图片 | 照片为浮动图片，排序或筛选后需复核对应关系 |
 
-1. 点击“选择 Excel 文件”，选择 `.xlsx`，也可将文件拖入窗口。
-2. 点击“转换并保存 Excel”。
-3. 在浏览器的下载目录中找到 `原文件名_照片版.xlsx`。若未自动下载，点击“再次保存转换结果”。
+## 下载与版本
 
-两个系统版本使用同一套离线代码，压缩包名称按平台区分；它们不是原生 `.app` 或 `.exe` 安装程序。
+| 入口 / 平台 | 当前版本 | 获取方式 |
+| --- | --- | --- |
+| 在线网页 | **main · 当前源码** | [浏览器打开](https://seu-peter.github.io/Base64Photo/) |
+| 离线单文件 | **v1.0.0** | [HTML](https://github.com/SEU-Peter/Base64Photo/releases/download/v1.0.0/Base64Photo.html) |
+| macOS 离线包 | **v1.0.0** | [ZIP](https://github.com/SEU-Peter/Base64Photo/releases/download/v1.0.0/Base64Photo-macOS.zip) |
+| Win7 32 位离线包 | **v1.0.0** | [ZIP](https://github.com/SEU-Peter/Base64Photo/releases/download/v1.0.0/Base64Photo-Win7-x86.zip) |
 
-页面右上角的 GitHub 图标可打开本项目的公开仓库，查看源码、文档及发布版本。
+两个系统 ZIP 包使用同一套浏览器离线代码，不是原生应用安装程序。在线页面随源码部署，已发布离线附件仍是 v1.0.0；源码后续变化不会自动更新旧附件。
 
-## 功能
+## 数据与使用边界
 
-- 自动检查全部工作表，无需指定照片列。
-- 识别 JPEG、PNG、GIF、BMP 的 Base64 编码，包括 `data:image/...;base64,` 前缀、换行和空白。
-- 将有效编码替换为嵌入图片，按比例缩放，并适当增加照片所在行高、列宽。
-- 保留其他单元格内容、公式和格式，以及工作簿中已有的图片。
-- 无效或被截断的编码保留原文，显示具体工作表和单元格位置。
-- 文件在浏览器本机内存中处理，无上传接口。网页版首次访问需要联网加载页面，离线版可在断网环境中使用。
+- 输入支持普通、未加密的 `.xlsx`；旧 `.xls` 需先转换，不处理宏工作簿或 Strict Open XML。
+- 单文件上限 30 MB，单张图片约 10 MB，照片上限 1000 张；大工作簿建议拆分。
+- 已完成 macOS Chrome 的实际转换、下载与回读检查；旧浏览器分支经过模拟，尚未在真实 Win7 / IE11 环境实测。
+- 离线版打开后可断网处理；使用照片与数据时，仍需遵守本地环境的管理和保密要求。
 
-## 系统兼容与限制
+## 文档与开发
 
-Mac 可使用 Safari、Chrome 或 Firefox。Win7 32 位可使用已安装的兼容浏览器，例如 32 位 Chrome 109；代码也提供 IE11 的保存及 Promise 兼容处理。IE8、IE9 不适用。
+| 文档 | 内容 |
+| --- | --- |
+| [使用指南](docs/usage.md) | 详细操作、运行条件与常见问题 |
+| [视觉资源维护](docs/readme-design.md) | 同系列封面、功能图解与网页字标 |
+| [发布规范](docs/releasing.md) | 版本、附件、徽章与发布检查 |
+| [发布记录](https://github.com/SEU-Peter/Base64Photo/releases) | 正式版本与使用包 |
 
-已在 macOS Chrome 上完成实际选择文件、转换、下载及回读验证；旧浏览器兼容分支经过模拟测试。尚未在 Windows 7 32 位或真实 IE11 环境中实测，因此这部分仍需在目标电脑上验证。Chrome 的 Windows 7 支持版本可参阅 [官方说明](https://support.google.com/chrome/a/answer/7100626)。
-
-- 输入仅支持普通、未加密的 `.xlsx`。旧 `.xls` 请先用 Excel/WPS 另存为 `.xlsx`。
-- 不处理宏工作簿、数字签名或 Strict Open XML 工作簿。
-- 单文件上限 30 MB，单张图片约 10 MB，照片上限 1000 张，较大的工作簿建议拆分。
-- 原文件中的编码若已被截断，无法恢复缺失的图片数据。
-- 照片使用原生 Excel 浮动图片，定位在对应单元格上方并随单元格移动，不是新版 Excel 的“单元格图片值”。排序、筛选后请复核照片与记录的对应关系。
-
-## 开发与打包
-
-以下环境只供开发者使用，最终用户无需安装。
-
-需要 Node.js 20 或以上。构建使用随仓库提供的 JSZip，不需要联网下载运行依赖：
+从源码开始：
 
 ```sh
 node build.mjs
 ```
 
-生成文件位于 `dist/`，包含通用 HTML 和两个系统压缩包。本地构建保留中文文件名，GitHub Release 使用上表中的英文附件名；文件内容相同。包内文件名使用英文，便于旧 Windows 解压工具处理。
+需要 Node.js 20 或更新版本。`npm test` 执行构建与浏览器回归；测试使用虚构工作簿与图片。完整说明见 [使用与开发指南](docs/usage.md#开发与打包)。
 
-构建同时生成 `_site/index.html`。推送到 `main` 后，GitHub Actions 会自动将 `_site/` 发布到 GitHub Pages；也可在 Actions 中手动运行 `Deploy GitHub Pages`。
+## 授权与作者
 
-运行浏览器测试：
+© 2026 万晔 · Designed by **Wan Ye** · [All in WAN 工具集](https://github.com/SEU-Peter/All-in-WAN)
 
-```sh
-npm install
-npx playwright install chromium
-npm test
-```
-
-如需使用电脑上已有的 Chrome，可通过环境变量 `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` 指定可执行文件路径。测试使用程序生成的模拟表格与图片，不需要真实业务数据。
-
-测试覆盖多工作表、共享字符串、带前缀的图片编码、已有图片保留、公式保留、无效编码、无照片工作簿、旧 `.xls` 拒绝、离线网络检查，以及旧浏览器 Promise 和保存接口兼容分支。
-
-主要文件：`template.html` 为界面，`app.js` 为文件选择与保存，`converter.js` 为 Excel 图片转换，`build.mjs` 为打包脚本，`verify.mjs` 为浏览器测试。
-
-## 第三方组件
-
-内置 [JSZip 3.10.1](https://github.com/Stuk/jszip)，许可原文见 [vendor/JSZip-LICENSE.txt](vendor/JSZip-LICENSE.txt)。发布包中也附带该许可。
-
-## 维护与发布
-
-[发布规范](docs/releasing.md) · [All in WAN 工具集](https://github.com/SEU-Peter/All-in-WAN)
+项目自身尚未声明开源许可证。内置 JSZip 的授权见 [JSZip 许可证](vendor/JSZip-LICENSE.txt)。 文档图解使用 Lucide，原始授权见 [图标许可证](docs/assets/licenses/Lucide.txt)；封面字标的字体授权见 [字体许可证](docs/assets/licenses/Pacifico.txt)。

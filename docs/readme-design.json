@@ -1,0 +1,70 @@
+{
+  "project": "Base64Photo",
+  "wordmark": "Base64Photo",
+  "font": "design/pacifico.ttf",
+  "kind": "photo",
+  "subtitle": "让编码，变回照片。",
+  "context": "Base64 识别 · 照片还原 · Excel 导出",
+  "signature": "读入表格，找回本该看见的照片。",
+  "descriptor": "Excel 照片还原 · 浏览器本机处理 · 在线与离线",
+  "guide_context": "选择工作簿 · 识别编码 · 下载照片版",
+  "guide_footer": "仅在浏览器处理，原始工作簿保持不变",
+  "operations": [
+    {
+      "title": "自动识别",
+      "subtitle": "无需指定照片列",
+      "icon": "search",
+      "input": "原始 XLSX",
+      "action": "扫描全部工作表",
+      "short": [
+        "扫描全部",
+        "工作表"
+      ],
+      "output": "有效图片编码",
+      "in_art": "table",
+      "out_art": "code",
+      "note": "识别编码前缀、换行和空白"
+    },
+    {
+      "title": "还原照片",
+      "subtitle": "编码变为图片",
+      "icon": "file",
+      "input": "图片编码",
+      "action": "按比例嵌入图片",
+      "short": [
+        "按比例",
+        "嵌入图片"
+      ],
+      "output": "工作簿内照片",
+      "in_art": "code",
+      "out_art": "photo",
+      "note": "无效或截断的编码保留原文"
+    },
+    {
+      "title": "保存结果",
+      "subtitle": "保留其他内容",
+      "icon": "download",
+      "input": "转换后工作簿",
+      "action": "另存为照片版 Excel",
+      "short": [
+        "另存为",
+        "照片版表格"
+      ],
+      "output": "照片版.xlsx",
+      "in_art": "photo",
+      "out_art": "table",
+      "note": "保留其他内容、公式和已有图片"
+    }
+  ],
+  "palette": {
+    "accent": "#5d4384",
+    "soft": "#cdbbe3",
+    "bg": "#f8f6fb",
+    "ink": "#3d2f53",
+    "muted": "#756382",
+    "line": "#ded5e8",
+    "dark_bg": "#241e2e",
+    "dark_paper": "#31273e",
+    "dark_line": "#5f4b71"
+  }
+}

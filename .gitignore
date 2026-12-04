@@ -12,3 +12,6 @@ playwright-report/
 *.zip
 .env
 .env.*
+
+# Optional README font tooling
+.readme-venv/
