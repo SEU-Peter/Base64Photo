@@ -43,8 +43,7 @@
       "alt": "已发布版本",
       "label": "版本",
       "message": "v1.0.0",
-      "color": "#5d4384",
-      "source_url": "https://img.shields.io/github/v/release/SEU-Peter/Base64Photo?style=flat&label=%E7%89%88%E6%9C%AC&labelColor=343e36&color=5d4384"
+      "color": "#5d4384"
     },
     {
       "id": "updated",

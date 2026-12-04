@@ -9,7 +9,7 @@
   <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest"><img src="docs/assets/badges/download.svg" alt="下载离线版"></a>
   <a href="#下载与使用"><img src="docs/assets/badges/guide.svg" alt="使用指南"></a>
   <a href="https://github.com/SEU-Peter/Base64Photo/releases"><img src="docs/assets/badges/history.svg" alt="更新记录"></a>
-  <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest"><img src="https://img.shields.io/github/v/release/SEU-Peter/Base64Photo?style=flat&amp;label=%E7%89%88%E6%9C%AC&amp;labelColor=343e36&amp;color=5d4384" alt="已发布版本"></a>
+  <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest"><img src="docs/assets/badges/version.svg" alt="已发布版本"></a>
   <a href="https://github.com/SEU-Peter/Base64Photo/commits/main/"><img src="docs/assets/badges/updated.svg" alt="最近更新"></a>
 </p>
 <!-- readme-badges:end -->
