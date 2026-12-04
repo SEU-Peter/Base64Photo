@@ -2,9 +2,17 @@
 
 将 Excel 单元格里的 Base64 图片编码还原为照片，再导出为 `.xlsx`。可在线使用，也可下载到本地离线运行，无需安装 Office、Python 或 Node.js。
 
-**[在线使用 Base64Photo](https://seu-peter.github.io/Base64Photo/)**
-
-[GitHub 公开仓库](https://github.com/SEU-Peter/Base64Photo) · [下载离线版](https://github.com/SEU-Peter/Base64Photo/releases/latest)
+<!-- readme-badges:start -->
+<p align="center">
+  <a href="https://seu-peter.github.io/Base64Photo/"><img src="docs/assets/badges/online.svg" alt="在线使用"></a>
+  <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest/download/Base64Photo.html"><img src="docs/assets/badges/offline.svg" alt="离线单文件"></a>
+  <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest"><img src="docs/assets/badges/download.svg" alt="下载离线版"></a>
+  <a href="#下载与使用"><img src="docs/assets/badges/guide.svg" alt="使用指南"></a>
+  <a href="https://github.com/SEU-Peter/Base64Photo/releases"><img src="docs/assets/badges/history.svg" alt="更新记录"></a>
+  <a href="https://github.com/SEU-Peter/Base64Photo/releases/latest"><img src="https://img.shields.io/github/v/release/SEU-Peter/Base64Photo?style=flat&amp;label=%E7%89%88%E6%9C%AC&amp;labelColor=343e36&amp;color=5d4384" alt="已发布版本"></a>
+  <a href="https://github.com/SEU-Peter/Base64Photo/commits/main/"><img src="https://img.shields.io/github/last-commit/SEU-Peter/Base64Photo/main?style=flat&amp;label=%E6%9B%B4%E6%96%B0&amp;labelColor=343e36&amp;color=6c8565" alt="最近更新"></a>
+</p>
+<!-- readme-badges:end -->
 
 网页版打开后，文件读取、照片转换和导出均在浏览器本机完成，不会上传 Excel 或照片。
 
@@ -86,3 +94,7 @@ npm test
 ## 第三方组件
 
 内置 [JSZip 3.10.1](https://github.com/Stuk/jszip)，许可原文见 [vendor/JSZip-LICENSE.txt](vendor/JSZip-LICENSE.txt)。发布包中也附带该许可。
+
+## 维护与发布
+
+[发布规范](docs/releasing.md) · [All in WAN 工具集](https://github.com/SEU-Peter/All-in-WAN)

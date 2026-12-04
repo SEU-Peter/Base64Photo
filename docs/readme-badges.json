@@ -1,0 +1,59 @@
+{
+  "project": "Base64Photo",
+  "private": false,
+  "badges": [
+    {
+      "id": "online",
+      "href": "https://seu-peter.github.io/Base64Photo/",
+      "alt": "在线使用",
+      "message": "在线使用",
+      "color": "#5d4384"
+    },
+    {
+      "id": "offline",
+      "href": "https://github.com/SEU-Peter/Base64Photo/releases/latest/download/Base64Photo.html",
+      "alt": "离线单文件",
+      "message": "离线单文件",
+      "color": "#647f60"
+    },
+    {
+      "id": "download",
+      "href": "https://github.com/SEU-Peter/Base64Photo/releases/latest",
+      "alt": "下载离线版",
+      "message": "下载离线版",
+      "color": "#647f60"
+    },
+    {
+      "id": "guide",
+      "href": "#下载与使用",
+      "alt": "使用指南",
+      "message": "使用指南",
+      "color": "#647f60"
+    },
+    {
+      "id": "history",
+      "href": "https://github.com/SEU-Peter/Base64Photo/releases",
+      "alt": "更新记录",
+      "message": "更新记录",
+      "color": "#647f60"
+    },
+    {
+      "id": "version",
+      "href": "https://github.com/SEU-Peter/Base64Photo/releases/latest",
+      "alt": "已发布版本",
+      "label": "版本",
+      "message": "v1.0.0",
+      "color": "#5d4384",
+      "source_url": "https://img.shields.io/github/v/release/SEU-Peter/Base64Photo?style=flat&label=%E7%89%88%E6%9C%AC&labelColor=343e36&color=5d4384"
+    },
+    {
+      "id": "updated",
+      "href": "https://github.com/SEU-Peter/Base64Photo/commits/main/",
+      "alt": "最近更新",
+      "label": "更新",
+      "message": "查看提交",
+      "color": "#6c8565",
+      "source_url": "https://img.shields.io/github/last-commit/SEU-Peter/Base64Photo/main?style=flat&label=%E6%9B%B4%E6%96%B0&labelColor=343e36&color=6c8565"
+    }
+  ]
+}
