@@ -52,8 +52,7 @@
       "alt": "最近更新",
       "label": "更新",
       "message": "查看提交",
-      "color": "#6c8565",
-      "source_url": "https://img.shields.io/github/last-commit/SEU-Peter/Base64Photo/main?style=flat&label=%E6%9B%B4%E6%96%B0&labelColor=343e36&color=6c8565"
+      "color": "#6c8565"
     }
   ]
 }
